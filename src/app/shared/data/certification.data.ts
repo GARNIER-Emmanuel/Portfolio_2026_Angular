@@ -2,6 +2,93 @@ import { Certification } from "../interfaces";
 
 export const CERTIFICATIONS_DATA: Certification[] = [
     {
+        id: '19',
+        name: 'Claude 101',
+        image: 'certif-claude-101.png',
+        image_minimize: 'certif-claude-101-640-452.png',
+        obtained_date: '2026',
+        description: $localize`:@@certif_19_desc:Maîtriser les fondamentaux de Claude et le prompting efficace (framework AI Fluency 4D)
+Naviguer dans l'écosystème Claude selon le type de tâche : Chat, Cowork et Code
+Structurer son travail et le contexte réutilisable avec les Projects, Skills et Artifacts
+Étendre les capacités de Claude via les Connectors, la recherche web et le mode Research`,
+        site: 'Claude Academy',
+        link: 'https://academy.claude.com/badges/fe81aeb1-6169-4080-8e5e-6f546c7f8604',
+        pdf: 'claude-academy-badge-claude-101.pdf',
+        status: 'obtained'
+    },
+    {
+        id: '23',
+        name: 'Claude Code 101',
+        image: '',
+        description: $localize`:@@certif_23_desc:Installer et configurer Claude Code dans le terminal, l'IDE (VS Code, JetBrains) et sur le web
+Maîtriser la boucle agentique, les modes d'exécution et la gestion du contexte (/compact, /clear, /context)
+Structurer la mémoire projet persistante avec CLAUDE.md et appliquer le workflow Explore → Plan → Code → Commit
+Étendre Claude Code avec des sous-agents personnalisés, des serveurs MCP et des hooks`,
+        site: 'Claude Academy',
+        link: 'https://academy.claude.com/courses/claude-code-101',
+        status: 'in_progress'
+    },
+    {
+        id: '20',
+        name: 'Claude Code in action',
+        image: '',
+        description: $localize`:@@certif_20_desc:Maîtriser les workflows de développement quotidiens et le mode planification avant de coder
+Automatiser l'écriture et l'exécution des tests ainsi que les bonnes pratiques de revue de code
+Configurer les permissions, hooks, skills réutilisables et exécutions autonomes
+Intégrer Claude Code dans les pipelines CI/CD et workflows GitHub Actions`,
+        site: 'Claude Academy',
+        link: 'https://academy.claude.com/courses/claude-code-in-action',
+        status: 'in_progress'
+    },
+    {
+        id: '21',
+        name: 'Introduction to Model Context Protocol (MCP)',
+        image: '',
+        description: $localize`:@@certif_21_desc:Comprendre l'architecture client-serveur et le standard ouvert Model Context Protocol (MCP)
+Maîtriser les trois primitives fondamentales : Tools, Resources et Prompts
+Connecter Claude Code aux outils externes (bases PostgreSQL/MySQL, GitHub, Jira et documentation)
+Développer, tester et déboguer des serveurs et clients MCP avec MCP Inspector`,
+        site: 'Claude Academy',
+        link: 'https://academy.claude.com/courses/introduction-to-model-context-protocol',
+        status: 'in_progress'
+    },
+    {
+        id: '22',
+        name: 'Model Context Protocol: Advanced topics',
+        image: '',
+        description: $localize`:@@certif_22_desc:Approfondir l'architecture interne de MCP : modes de transport, sécurité et déploiement en production
+Mettre en œuvre les mécanismes avancés du protocole : sampling, notifications et roots
+Concevoir et sécuriser des serveurs MCP personnalisés adaptés aux workflows métiers
+Optimiser la gestion du contexte et l'orchestration de flux agentiques complexes`,
+        site: 'Claude Academy',
+        link: 'https://academy.claude.com/courses/model-context-protocol-advanced-topics',
+        status: 'in_progress'
+    },
+    {
+        id: '24',
+        name: 'Introduction to Agent Skills',
+        image: '',
+        description: $localize`:@@certif_24_desc:Comprendre l'architecture des Agent Skills et leur rôle face à CLAUDE.md, aux hooks et aux sous-agents
+Créer des skills réutilisables avec frontmatter SKILL.md et des descriptions fiables pour le déclenchement
+Configurer les accès outils (allowed-tools) et organiser des skills multi-fichiers à chargement progressif
+Partager, distribuer en équipe (dépôt Git, plugins) et diagnostiquer les problèmes de chargement ou conflits`,
+        site: 'Claude Academy',
+        link: 'https://academy.claude.com/courses/introduction-to-agent-skills',
+        status: 'in_progress'
+    },
+    {
+        id: '25',
+        name: 'Introduction to Subagents',
+        image: '',
+        description: $localize`:@@certif_25_desc:Comprendre le fonctionnement des sous-agents : fenêtre de contexte isolée, délégation et restitution de synthèse
+Créer des sous-agents personnalisés (/agents, Markdown + frontmatter YAML) au niveau projet ou utilisateur
+Concevoir des prompts système efficaces, des formats de sortie structurés et des restrictions d'outils
+Appliquer les bonnes pratiques et éviter les anti-patterns pour arbitrer quand déléguer à un sous-agent`,
+        site: 'Claude Academy',
+        link: 'https://academy.claude.com/courses/introduction-to-subagents',
+        status: 'in_progress'
+    },
+    {
         id: '1',
         name: 'Google AI Professional Certificate',
         image: 'Certif-Google-AI-final.png',
@@ -174,54 +261,6 @@ Conteneurisation Docker, déploiement Cloud et principes Clean Code & SOLID`,
         link: 'https://dyma.fr/',
         pdf: 'certification-spring-boot-GARNIER-BOIDUN-Emmanuel.pdf',
         status: 'obtained'
-    },
-    {
-        id: '19',
-        name: 'Claude Code 101',
-        image: '',
-        description: $localize`:@@certif_19_desc:Installer et configurer Claude Code sur des projets multi-fichiers (terminal et IDE)
-Maîtriser la boucle agentique et la gestion de la fenêtre de contexte (/compact, /clear, /context)
-Structurer la mémoire projet persistante avec CLAUDE.md (commandes Maven/Gradle et Angular CLI)
-Appliquer le workflow d'exploration, planification, implémentation et validation`,
-        site: 'Claude Academy',
-        link: 'https://academy.claude.com/fr/courses/claude-code-101',
-        status: 'in_progress'
-    },
-    {
-        id: '20',
-        name: 'Claude Code in action',
-        image: '',
-        description: $localize`:@@certif_20_desc:Maîtriser les workflows de développement quotidiens et le mode planification avant de coder
-Automatiser l'écriture et l'exécution des tests ainsi que les bonnes pratiques de revue de code
-Configurer les permissions, hooks, skills réutilisables et exécutions autonomes
-Intégrer Claude Code dans les pipelines CI/CD et workflows GitHub Actions`,
-        site: 'Claude Academy',
-        link: 'https://academy.claude.com/courses/claude-code-in-action',
-        status: 'in_progress'
-    },
-    {
-        id: '21',
-        name: 'Introduction to Model Context Protocol (MCP)',
-        image: '',
-        description: $localize`:@@certif_21_desc:Comprendre l'architecture client-serveur et le standard ouvert Model Context Protocol (MCP)
-Maîtriser les trois primitives fondamentales : Tools, Resources et Prompts
-Connecter Claude Code aux outils externes (bases PostgreSQL/MySQL, GitHub, Jira et documentation)
-Développer, tester et déboguer des serveurs et clients MCP avec MCP Inspector`,
-        site: 'Claude Academy',
-        link: 'https://academy.claude.com/courses/introduction-to-model-context-protocol',
-        status: 'in_progress'
-    },
-    {
-        id: '22',
-        name: 'Model Context Protocol: Advanced topics',
-        image: '',
-        description: $localize`:@@certif_22_desc:Approfondir l'architecture interne de MCP : modes de transport, sécurité et déploiement en production
-Mettre en œuvre les mécanismes avancés du protocole : sampling, notifications et roots
-Concevoir et sécuriser des serveurs MCP personnalisés adaptés aux workflows métiers
-Optimiser la gestion du contexte et l'orchestration de flux agentiques complexes`,
-        site: 'Claude Academy',
-        link: 'https://academy.claude.com/courses/model-context-protocol-advanced-topics',
-        status: 'in_progress'
     },
     {
         id: '13',

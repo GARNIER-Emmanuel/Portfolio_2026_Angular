@@ -1728,14 +1728,27 @@ Security, compliance, and deployment of generative AI solutions in production en
         </context-group>
       </trans-unit>
       <trans-unit id="certif_19_desc" datatype="html">
-        <source>Installer et configurer Claude Code sur des projets multi-fichiers (terminal et IDE)
-Maîtriser la boucle agentique et la gestion de la fenêtre de contexte (/compact, /clear, /context)
-Structurer la mémoire projet persistante avec CLAUDE.md (commandes Maven/Gradle et Angular CLI)
-Appliquer le workflow d&apos;exploration, planification, implémentation et validation</source>
-        <target>Install and configure Claude Code across multi-file projects (terminal and IDE)
-Master the agentic loop and context window management (/compact, /clear, /context)
-Structure persistent project memory with CLAUDE.md (Maven/Gradle and Angular CLI commands)
-Apply the explore, plan, implement, and verify development workflow</target>
+        <source>Maîtriser les fondamentaux de Claude et le prompting efficace (framework AI Fluency 4D)
+Naviguer dans l&apos;écosystème Claude selon le type de tâche : Chat, Cowork et Code
+Structurer son travail et le contexte réutilisable avec les Projects, Skills et Artifacts
+Étendre les capacités de Claude via les Connectors, la recherche web et le mode Research</source>
+        <target>Master Claude fundamentals and effective prompting (4D AI Fluency framework)
+Navigate the Claude ecosystem by task type: Chat, Cowork, and Code
+Organize work and reusable context using Projects, Skills, and Artifacts
+Extend Claude&apos;s capabilities with Connectors, live web search, and Research mode</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/data/certification.data.ts</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="certif_23_desc" datatype="html">
+        <source>Installer et configurer Claude Code dans le terminal, l&apos;IDE (VS Code, JetBrains) et sur le web
+Maîtriser la boucle agentique, les modes d&apos;exécution et la gestion du contexte (/compact, /clear, /context)
+Structurer la mémoire projet persistante avec CLAUDE.md et appliquer le workflow Explore → Plan → Code → Commit
+Étendre Claude Code avec des sous-agents personnalisés, des serveurs MCP et des hooks</source>
+        <target>Install and configure Claude Code in the terminal, IDE (VS Code, JetBrains), and on the web
+Master the agentic loop, execution modes, and context management (/compact, /clear, /context)
+Structure persistent project memory with CLAUDE.md and apply the Explore → Plan → Code → Commit workflow
+Extend Claude Code with custom subagents, MCP servers, and hooks</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/data/certification.data.ts</context>
         </context-group>
@@ -1775,6 +1788,32 @@ Optimiser la gestion du contexte et l&apos;orchestration de flux agentiques comp
 Implement advanced protocol mechanisms including sampling, notifications, and roots
 Design and secure custom MCP servers tailored to business workflows
 Optimize context management and orchestration for complex agentic flows</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/data/certification.data.ts</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="certif_24_desc" datatype="html">
+        <source>Comprendre l&apos;architecture des Agent Skills et leur rôle face à CLAUDE.md, aux hooks et aux sous-agents
+Créer des skills réutilisables avec frontmatter SKILL.md et des descriptions fiables pour le déclenchement
+Configurer les accès outils (allowed-tools) et organiser des skills multi-fichiers à chargement progressif
+Partager, distribuer en équipe (dépôt Git, plugins) et diagnostiquer les problèmes de chargement ou conflits</source>
+        <target>Understand Agent Skills architecture and how they differ from CLAUDE.md, hooks, and subagents
+Create reusable skills with SKILL.md frontmatter and clear descriptions for reliable triggering
+Configure tool access (allowed-tools) and structure multi-file skills with progressive disclosure
+Share skills across teams (Git repositories, plugins) and troubleshoot loading or conflict issues</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/data/certification.data.ts</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="certif_25_desc" datatype="html">
+        <source>Comprendre le fonctionnement des sous-agents : fenêtre de contexte isolée, délégation et restitution de synthèse
+Créer des sous-agents personnalisés (/agents, Markdown + frontmatter YAML) au niveau projet ou utilisateur
+Concevoir des prompts système efficaces, des formats de sortie structurés et des restrictions d&apos;outils
+Appliquer les bonnes pratiques et éviter les anti-patterns pour arbitrer quand déléguer à un sous-agent</source>
+        <target>Understand how subagents work: isolated context windows, task delegation, and returning clean summaries
+Create custom subagents (/agents, Markdown + YAML frontmatter) scoped at project or user level
+Design effective system prompts, structured output formats, and tool access restrictions
+Apply best practices and avoid anti-patterns to decide when to delegate to a subagent</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/data/certification.data.ts</context>
         </context-group>
