@@ -176,6 +176,54 @@ Conteneurisation Docker, déploiement Cloud et principes Clean Code & SOLID`,
         status: 'obtained'
     },
     {
+        id: '19',
+        name: 'Claude Code 101',
+        image: '',
+        description: $localize`:@@certif_19_desc:Installer et configurer Claude Code sur des projets multi-fichiers (terminal et IDE)
+Maîtriser la boucle agentique et la gestion de la fenêtre de contexte (/compact, /clear, /context)
+Structurer la mémoire projet persistante avec CLAUDE.md (commandes Maven/Gradle et Angular CLI)
+Appliquer le workflow d'exploration, planification, implémentation et validation`,
+        site: 'Claude Academy',
+        link: 'https://academy.claude.com/fr/courses/claude-code-101',
+        status: 'in_progress'
+    },
+    {
+        id: '20',
+        name: 'Claude Code in action',
+        image: '',
+        description: $localize`:@@certif_20_desc:Maîtriser les workflows de développement quotidiens et le mode planification avant de coder
+Automatiser l'écriture et l'exécution des tests ainsi que les bonnes pratiques de revue de code
+Configurer les permissions, hooks, skills réutilisables et exécutions autonomes
+Intégrer Claude Code dans les pipelines CI/CD et workflows GitHub Actions`,
+        site: 'Claude Academy',
+        link: 'https://academy.claude.com/courses/claude-code-in-action',
+        status: 'in_progress'
+    },
+    {
+        id: '21',
+        name: 'Introduction to Model Context Protocol (MCP)',
+        image: '',
+        description: $localize`:@@certif_21_desc:Comprendre l'architecture client-serveur et le standard ouvert Model Context Protocol (MCP)
+Maîtriser les trois primitives fondamentales : Tools, Resources et Prompts
+Connecter Claude Code aux outils externes (bases PostgreSQL/MySQL, GitHub, Jira et documentation)
+Développer, tester et déboguer des serveurs et clients MCP avec MCP Inspector`,
+        site: 'Claude Academy',
+        link: 'https://academy.claude.com/courses/introduction-to-model-context-protocol',
+        status: 'in_progress'
+    },
+    {
+        id: '22',
+        name: 'Model Context Protocol: Advanced topics',
+        image: '',
+        description: $localize`:@@certif_22_desc:Approfondir l'architecture interne de MCP : modes de transport, sécurité et déploiement en production
+Mettre en œuvre les mécanismes avancés du protocole : sampling, notifications et roots
+Concevoir et sécuriser des serveurs MCP personnalisés adaptés aux workflows métiers
+Optimiser la gestion du contexte et l'orchestration de flux agentiques complexes`,
+        site: 'Claude Academy',
+        link: 'https://academy.claude.com/courses/model-context-protocol-advanced-topics',
+        status: 'in_progress'
+    },
+    {
         id: '13',
         name: 'Claude Certified Developer - Foundations (CCDV-F)',
         image: '',

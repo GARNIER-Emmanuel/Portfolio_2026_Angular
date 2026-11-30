@@ -100,23 +100,6 @@ Frontend Angular Standalone (Signals, PrimeNG)`,
         ],
     },
     {
-        id: '4',
-        name: 'CineMatch',
-        date: '2026',
-        image: 'certif-angular-640-452.png',
-        description: $localize`:@@project_4_desc:Site web de recommandation cinématographique interactive (swipe duo synchronisé, roulette 3D, flux Letterboxd)
-Frontend Angular Glassmorphism
-Backend NestJS & TMDB API sous Docker`,
-        type: 'personal',
-        skills: [
-            { name: 'Angular', icon: 'devicon-angularjs-plain colored', category: 'frontend' },
-            { name: 'NestJS', icon: 'devicon-nestjs-plain colored', category: 'backend' },
-            { name: 'TypeScript', icon: 'devicon-typescript-plain colored', category: 'frontend' },
-            { name: 'Docker', icon: 'devicon-docker-plain colored', category: 'devops' },
-            { name: 'Vitest / TMDB', icon: 'movie', category: 'tools' },
-        ],
-    },
-    {
         id: '5',
         name: "Koacher",
         date: '2026',
@@ -131,21 +114,6 @@ Sauvegarde hors ligne et synchronisation via Supabase`,
             { name: 'TypeScript', icon: 'devicon-typescript-plain colored', category: 'frontend' },
             { name: 'Tailwind CSS', icon: 'devicon-tailwindcss-plain colored', category: 'frontend' },
             { name: 'PWA / Recharts', icon: 'fitness_center', category: 'tools' },
-        ],
-    },
-    {
-        id: '6',
-        name: 'FeedlyReader',
-        image: 'FeedlyReader.png',
-        date: '2024',
-        description: $localize`:@@project_6_desc:Agrégateur de flux RSS intelligent avec catégorisation thématique des actualités
-Développé avec React et Next.js
-Pour ma veille personnelle`,
-        type: 'personal',
-        skills: [
-            { name: 'React', icon: 'devicon-react-original colored', category: 'frontend' },
-            { name: 'Next.js', icon: 'devicon-nextjs-plain', category: 'frontend' },
-            { name: 'TypeScript', icon: 'devicon-typescript-plain colored', category: 'frontend' },
         ],
     },
     {

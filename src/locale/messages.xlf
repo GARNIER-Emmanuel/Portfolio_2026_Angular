@@ -299,6 +299,42 @@ Sécurité, conformité et déploiement de solutions d&apos;IA générative en e
           <context context-type="linenumber">240</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="certif_19_desc" datatype="html">
+        <source>Installer et configurer Claude Code sur des projets multi-fichiers (terminal et IDE)
+Maîtriser la boucle agentique et la gestion de la fenêtre de contexte (/compact, /clear, /context)
+Structurer la mémoire projet persistante avec CLAUDE.md (commandes Maven/Gradle et Angular CLI)
+Appliquer le workflow d&apos;exploration, planification, implémentation et validation</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/data/certification.data.ts</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="certif_20_desc" datatype="html">
+        <source>Maîtriser les workflows de développement quotidiens et le mode planification avant de coder
+Automatiser l&apos;écriture et l&apos;exécution des tests ainsi que les bonnes pratiques de revue de code
+Configurer les permissions, hooks, skills réutilisables et exécutions autonomes
+Intégrer Claude Code dans les pipelines CI/CD et workflows GitHub Actions</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/data/certification.data.ts</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="certif_21_desc" datatype="html">
+        <source>Comprendre l&apos;architecture client-serveur et le standard ouvert Model Context Protocol (MCP)
+Maîtriser les trois primitives fondamentales : Tools, Resources et Prompts
+Connecter Claude Code aux outils externes (bases PostgreSQL/MySQL, GitHub, Jira et documentation)
+Développer, tester et déboguer des serveurs et clients MCP avec MCP Inspector</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/data/certification.data.ts</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="certif_22_desc" datatype="html">
+        <source>Approfondir l&apos;architecture interne de MCP : modes de transport, sécurité et déploiement en production
+Mettre en œuvre les mécanismes avancés du protocole : sampling, notifications et roots
+Concevoir et sécuriser des serveurs MCP personnalisés adaptés aux workflows métiers
+Optimiser la gestion du contexte et l&apos;orchestration de flux agentiques complexes</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/data/certification.data.ts</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="exp_lunaas_title" datatype="html">
         <source>Développeur web freelance · Fondateur de Lunaas</source>
         <context-group purpose="location">
@@ -879,15 +915,6 @@ Frontend Angular Standalone (Signals, PrimeNG)</source>
           <context context-type="linenumber">89</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="project_4_desc" datatype="html">
-        <source>Site web de recommandation cinématographique interactive (swipe duo synchronisé, roulette 3D, flux Letterboxd)
-Frontend Angular Glassmorphism
-Backend NestJS &amp; TMDB API sous Docker</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/data/project.data.ts</context>
-          <context context-type="linenumber">107</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="project_5_desc" datatype="html">
         <source>PWA de suivi de musculation avec programmes personnalisables
 Séances guidées, historique et suivi des progrès
@@ -895,15 +922,6 @@ Sauvegarde hors ligne et synchronisation via Supabase</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/data/project.data.ts</context>
           <context context-type="linenumber">124</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="project_6_desc" datatype="html">
-        <source>Agrégateur de flux RSS intelligent avec catégorisation thématique des actualités
-Développé avec React et Next.js
-Pour ma veille personnelle</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/data/project.data.ts</context>
-          <context context-type="linenumber">141</context>
         </context-group>
       </trans-unit>
       <trans-unit id="project_7_desc" datatype="html">

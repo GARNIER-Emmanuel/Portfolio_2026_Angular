@@ -978,18 +978,6 @@ Angular Standalone frontend (Signals, PrimeNG)</target>
           <context context-type="linenumber">39</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="project_4_desc" datatype="html">
-        <source>Site web de recommandation cinématographique interactive (swipe duo synchronisé, roulette 3D, flux Letterboxd)
-Frontend Angular Glassmorphism
-Backend NestJS &amp; TMDB API sous Docker</source>
-        <target>Interactive movie recommendation website (synchronized duo swipe, 3D wheel, Letterboxd feed)
-Angular Glassmorphism frontend
-NestJS &amp; TMDB API backend under Docker</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/data/project.data.ts</context>
-          <context context-type="linenumber">57</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="project_5_desc" datatype="html">
         <source>PWA de suivi de musculation avec programmes personnalisables
 Séances guidées, historique et suivi des progrès
@@ -1012,18 +1000,6 @@ Automated unit, integration and end-to-end tests with GitHub Actions</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/data/project.data.ts</context>
           <context context-type="linenumber">55</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="project_6_desc" datatype="html">
-        <source>Agrégateur de flux RSS intelligent avec catégorisation thématique des actualités
-Développé avec React et Next.js
-Pour ma veille personnelle</source>
-        <target>Smart RSS feed aggregator with thematic news categorization
-Built with React and Next.js
-For my personal tech watch</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/data/project.data.ts</context>
-          <context context-type="linenumber">91</context>
         </context-group>
       </trans-unit>
       <trans-unit id="project_7_desc" datatype="html">
@@ -1747,6 +1723,58 @@ Sécurité, conformité et déploiement de solutions d&apos;IA générative en e
 Tool Use integration, autonomous agents, and multi-agent architectures
 Mastery of the Anthropic developer ecosystem, including the Claude Code CLI tool and the Model Context Protocol (MCP)
 Security, compliance, and deployment of generative AI solutions in production environments</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/data/certification.data.ts</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="certif_19_desc" datatype="html">
+        <source>Installer et configurer Claude Code sur des projets multi-fichiers (terminal et IDE)
+Maîtriser la boucle agentique et la gestion de la fenêtre de contexte (/compact, /clear, /context)
+Structurer la mémoire projet persistante avec CLAUDE.md (commandes Maven/Gradle et Angular CLI)
+Appliquer le workflow d&apos;exploration, planification, implémentation et validation</source>
+        <target>Install and configure Claude Code across multi-file projects (terminal and IDE)
+Master the agentic loop and context window management (/compact, /clear, /context)
+Structure persistent project memory with CLAUDE.md (Maven/Gradle and Angular CLI commands)
+Apply the explore, plan, implement, and verify development workflow</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/data/certification.data.ts</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="certif_20_desc" datatype="html">
+        <source>Maîtriser les workflows de développement quotidiens et le mode planification avant de coder
+Automatiser l&apos;écriture et l&apos;exécution des tests ainsi que les bonnes pratiques de revue de code
+Configurer les permissions, hooks, skills réutilisables et exécutions autonomes
+Intégrer Claude Code dans les pipelines CI/CD et workflows GitHub Actions</source>
+        <target>Master daily development workflows and planning mode before writing code
+Automate test writing and execution alongside code review best practices
+Configure permissions, hooks, reusable skills, and autonomous runs
+Integrate Claude Code into CI/CD pipelines and GitHub Actions workflows</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/data/certification.data.ts</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="certif_21_desc" datatype="html">
+        <source>Comprendre l&apos;architecture client-serveur et le standard ouvert Model Context Protocol (MCP)
+Maîtriser les trois primitives fondamentales : Tools, Resources et Prompts
+Connecter Claude Code aux outils externes (bases PostgreSQL/MySQL, GitHub, Jira et documentation)
+Développer, tester et déboguer des serveurs et clients MCP avec MCP Inspector</source>
+        <target>Understand the client-server architecture and the open Model Context Protocol (MCP) standard
+Master the three core primitives: Tools, Resources, and Prompts
+Connect Claude Code to external tools (PostgreSQL/MySQL databases, GitHub, Jira, and documentation)
+Build, test, and debug MCP servers and clients using MCP Inspector</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/data/certification.data.ts</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="certif_22_desc" datatype="html">
+        <source>Approfondir l&apos;architecture interne de MCP : modes de transport, sécurité et déploiement en production
+Mettre en œuvre les mécanismes avancés du protocole : sampling, notifications et roots
+Concevoir et sécuriser des serveurs MCP personnalisés adaptés aux workflows métiers
+Optimiser la gestion du contexte et l&apos;orchestration de flux agentiques complexes</source>
+        <target>Deep dive into MCP internal architecture: transport modes, security, and production deployment
+Implement advanced protocol mechanisms including sampling, notifications, and roots
+Design and secure custom MCP servers tailored to business workflows
+Optimize context management and orchestration for complex agentic flows</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/data/certification.data.ts</context>
         </context-group>
