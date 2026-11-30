@@ -4,7 +4,7 @@ export const EXPERIENCES_DATA: Experience[] = [
     {
         id: 'lunaas',
         name: 'Lunaas – Bordeaux',
-        logo: 'lunaas-logo.png',
+        logo: 'logos/lunaas-logo.png',
 
         title: $localize`:@@exp_lunaas_title:Développeur web freelance · Fondateur de Lunaas`,
 
@@ -45,7 +45,7 @@ export const EXPERIENCES_DATA: Experience[] = [
     {
         id: '1',
         name: 'CGI – Bordeaux',
-        logo: 'cgi.png',
+        logo: 'logos/cgi.png',
 
         title: $localize`:@@exp_1_title:Développeur Java Full Stack (Alternance)`,
 
@@ -148,7 +148,7 @@ export const EXPERIENCES_DATA: Experience[] = [
     {
         id: '2',
         name: 'ElementRoot – Pau',
-        logo: 'elementroot.png',
+        logo: 'logos/elementroot.png',
 
         title: $localize`:@@exp_2_title:Développeur Web (Stage)`,
 
@@ -219,7 +219,7 @@ export const EXPERIENCES_DATA: Experience[] = [
     {
         id: '3',
         name: 'Madness Escape Game – Pau',
-        logo: 'madness.png',
+        logo: 'logos/madness.png',
 
         title: $localize`:@@exp_3_title:Développeur Web (Stage)`,
 
@@ -274,7 +274,7 @@ export const EXPERIENCES_DATA: Experience[] = [
     {
         id: '5',
         name: 'Sup de Vinci – Bordeaux',
-        logo: 'supdevinci.png',
+        logo: 'logos/supdevinci.png',
         title: $localize`:@@exp_5_title:Master – Développeur Full Stack`,
         period: $localize`:@@exp_5_period:08/2024 – Présent`,
         resume: $localize`:@@exp_5_resume:Formation en développement Full Stack avancé.`,
@@ -295,7 +295,7 @@ Pilotage de projets d'envergure et méthodologies agiles avancées`,
     {
         id: '6',
         name: 'CESI – Bordeaux',
-        logo: 'cesi.png',
+        logo: 'logos/cesi.png',
         title: $localize`:@@exp_6_title:Bachelor Concepteur Développeur d’Applications`,
         period: $localize`:@@exp_6_period:09/2023 – 09/2024`,
         resume: $localize`:@@exp_6_resume:Conception, modélisation et déploiement d'applications logicielles et web.`,
@@ -318,7 +318,7 @@ Pilotage de projets, gestion du temps, du budget et des choix techniques`,
     {
         id: '7',
         name: 'Lycée Saint-John Perse – Pau',
-        logo: 'saint-john-perse.png',
+        logo: 'logos/saint-john-perse.png',
         title: $localize`:@@exp_7_title:BTS SIO (SLAM – Solutions Logicielles et Applications Métiers)`,
         period: $localize`:@@exp_7_period:08/2021 – 06/2023`,
         resume: $localize`:@@exp_7_resume:Fondamentaux du développement logiciel, modélisation de données et web.`,
@@ -340,7 +340,7 @@ Travail en équipe, gestion de versions avec Git et gestion de projets informati
     {
         id: '8',
         name: 'Lycée Saint Cricq – Pau',
-        logo: 'saint-cricq.png',
+        logo: 'logos/saint-cricq.png',
         title: $localize`:@@exp_8_title:BAC STI2D (Sciences et Technologies de l’Industrie et du Dév. Durable)`,
         period: $localize`:@@exp_8_period:08/2019 – 06/2021`,
         resume: $localize`:@@exp_8_resume:Formation technologique axée sur les systèmes numériques et l'innovation.`,

@@ -4,8 +4,8 @@ export const CERTIFICATIONS_DATA: Certification[] = [
     {
         id: '19',
         name: 'Claude 101',
-        image: 'certif-claude-101.png',
-        image_minimize: 'certif-claude-101-640-452.png',
+        image: 'certifications/certif-claude-101.png',
+        image_minimize: 'certifications/certif-claude-101-640-452.png',
         obtained_date: '2026',
         description: $localize`:@@certif_19_desc:Maîtriser les fondamentaux de Claude et le prompting efficace (framework AI Fluency 4D)
 Naviguer dans l'écosystème Claude selon le type de tâche : Chat, Cowork et Code
@@ -13,7 +13,7 @@ Structurer son travail et le contexte réutilisable avec les Projects, Skills et
 Étendre les capacités de Claude via les Connectors, la recherche web et le mode Research`,
         site: 'Claude Academy',
         link: 'https://academy.claude.com/badges/fe81aeb1-6169-4080-8e5e-6f546c7f8604',
-        pdf: 'claude-academy-badge-claude-101.pdf',
+        pdf: 'certifications/claude-academy-badge-claude-101.pdf',
         status: 'obtained'
     },
     {
@@ -91,8 +91,8 @@ Appliquer les bonnes pratiques et éviter les anti-patterns pour arbitrer quand 
     {
         id: '1',
         name: 'Google AI Professional Certificate',
-        image: 'Certif-Google-AI-final.png',
-        image_minimize: 'Certif-Google-AI-final-640-452.png',
+        image: 'certifications/Certif-Google-AI-final.png',
+        image_minimize: 'certifications/Certif-Google-AI-final-640-452.png',
         obtained_date: '2026',
         description: $localize`:@@certif_1_desc:Adopter une posture de collaborateur : formuler des instructions claires pour guider l'IA comme un partenaire métier
 Comprendre le fonctionnement et les limites des modèles pour un usage éthique, fiable et responsable
@@ -105,8 +105,8 @@ Concevoir des applications personnalisées adaptées aux besoins métiers via le
     {
         id: '2',
         name: 'AI for App Deployment',
-        image: 'Certif-Google-AI-5.png',
-        image_minimize: 'Certif-Google-AI-5-640-452.png',
+        image: 'certifications/Certif-Google-AI-5.png',
+        image_minimize: 'certifications/Certif-Google-AI-5-640-452.png',
         obtained_date: '2026',
         description: $localize`:@@certif_2_desc:Transformer une idée en plan structuré et générer un premier prototype interactif assisté par l'IA
 Tester, débugger avec l'IA et itérer rapidement pour fiabiliser le prototype
@@ -119,8 +119,8 @@ Utiliser Google AI Studio pour orchestrer l'ensemble du cycle de vie de l'applic
     {
         id: '3',
         name: 'AI for App Building',
-        image: 'Certif-Google-AI-8.png',
-        image_minimize: 'Certif-Google-AI-8-640-452.png',
+        image: 'certifications/Certif-Google-AI-8.png',
+        image_minimize: 'certifications/Certif-Google-AI-8-640-452.png',
         obtained_date: '2026',
         description: $localize`:@@certif_3_desc:Analyser les workflows professionnels pour cibler les tâches à forte valeur ajoutée à automatiser
 Construire des applications web fonctionnelles grâce aux techniques de vibe coding
@@ -133,8 +133,8 @@ Concevoir des solutions sur mesure avec des outils avancés comme Google AI Stud
     {
         id: '4',
         name: 'AI for Data Analysis',
-        image: 'Certif-Google-AI-7.png',
-        image_minimize: 'Certif-Google-AI-7-640-452.png',
+        image: 'certifications/Certif-Google-AI-7.png',
+        image_minimize: 'certifications/Certif-Google-AI-7-640-452.png',
         obtained_date: '2026',
         description: $localize`:@@certif_4_desc:Définir les métriques de performance et indicateurs clés alignés sur les objectifs métiers
 Nettoyer, structurer et normaliser des données brutes grâce à des prompts ciblés
@@ -147,8 +147,8 @@ Créer des visualisations de données percutantes pour communiquer efficacement 
     {
         id: '5',
         name: 'AI for Content Creation',
-        image: 'Certif-Google-AI-6.png',
-        image_minimize: 'Certif-Google-AI-6-640-452.png',
+        image: 'certifications/Certif-Google-AI-6.png',
+        image_minimize: 'certifications/Certif-Google-AI-6-640-452.png',
         obtained_date: '2026',
         description: $localize`:@@certif_5_desc:Générer des assets visuels et vidéos haute définition à partir de concepts créatifs avec Gemini
 Concevoir des présentations professionnelles et captivantes avec Gemini dans Google Slides
@@ -161,8 +161,8 @@ Définir des chartes et directives graphiques pour garantir la cohérence de mar
     {
         id: '6',
         name: 'AI for Writing and Communicating',
-        image: 'Certif-Google-AI-4.png',
-        image_minimize: 'Certif-Google-AI-4-640-452.png',
+        image: 'certifications/Certif-Google-AI-4.png',
+        image_minimize: 'certifications/Certif-Google-AI-4-640-452.png',
         obtained_date: '2026',
         description: $localize`:@@certif_6_desc:Synthétiser les réunions avec Gemini dans Google Meet : résumés exécutifs et plans d'action clairs
 Affiner la rédaction et préparer les prises de parole stratégiques grâce aux retours critiques de l'IA
@@ -175,8 +175,8 @@ Simuler des scénarios professionnels et jeux de rôles en temps réel avec Gemi
     {
         id: '7',
         name: 'AI for Research and Insights',
-        image: 'Certif-Google-AI-3.png',
-        image_minimize: 'Certif-Google-AI-3-640-452.png',
+        image: 'certifications/Certif-Google-AI-3.png',
+        image_minimize: 'certifications/Certif-Google-AI-3-640-452.png',
         obtained_date: '2026',
         description: $localize`:@@certif_7_desc:Synthétiser de multiples sources documentaires avec Gemini Deep Research pour générer des rapports complets
 Créer un centre de connaissances centralisé avec Gemini Notebook pour analyser des entrées multimodales
@@ -189,8 +189,8 @@ Vérifier l'exactitude des sources et ancrer les synthèses sur des données fia
     {
         id: '8',
         name: 'AI for Brainstorming and Planning',
-        image: 'Certif-Google-AI-2.png',
-        image_minimize: 'Certif-Google-AI-2-640-452.png',
+        image: 'certifications/Certif-Google-AI-2.png',
+        image_minimize: 'certifications/Certif-Google-AI-2-640-452.png',
         obtained_date: '2026',
         description: $localize`:@@certif_8_desc:Explorer et stimuler l'innovation en utilisant l'IA comme sparring-partner créatif
 Évaluer et prioriser les idées selon des grilles d'analyse et critères de décision objectifs
@@ -203,8 +203,8 @@ Centraliser et structurer la documentation projet au sein d'une base de connaiss
     {
         id: '9',
         name: 'AI Fundamentals',
-        image: 'Certif-Google-IA-1.png',
-        image_minimize: 'Certif-Google-IA-1-640-452.png',
+        image: 'certifications/Certif-Google-IA-1.png',
+        image_minimize: 'certifications/Certif-Google-IA-1-640-452.png',
         obtained_date: '2026',
         description: $localize`:@@certif_9_desc:Maîtriser les concepts fondamentaux de l'IA générative et son application en contexte pro
 Structurer des prompts efficaces et contextualisés pour obtenir des résultats précis et pertinents
@@ -217,8 +217,8 @@ Identifier les opportunités clés d'intégration de l'IA dans son flux de trava
     {
         id: '10',
         name: 'Claude Code',
-        image: 'certif-claude-code.png',
-        image_minimize: 'certif-claude-code-640-452.png',
+        image: 'certifications/certif-claude-code.png',
+        image_minimize: 'certifications/certif-claude-code-640-452.png',
         obtained_date: '2026',
         description: $localize`:@@certif_12_desc:Maîtriser Claude Code, les agents IA et la gestion du contexte
 Configurer les permissions, la sécurité et la mémoire du projet
@@ -226,14 +226,14 @@ Automatiser les workflows avec les skills, MCP, sous-agents et hooks
 Développer et valider un projet complet avec Git, tests, revues de code et CI/CD`,
         site: 'Dyma',
         link: 'https://dyma.fr/',
-        pdf: 'certification-claude-code.pdf',
+        pdf: 'certifications/certification-claude-code.pdf',
         status: 'obtained'
     },
     {
         id: '11',
         name: 'Angular',
-        image: 'certif-angular.png',
-        image_minimize: 'certif-angular-640-452.png',
+        image: 'certifications/certif-angular.png',
+        image_minimize: 'certifications/certif-angular-640-452.png',
         obtained_date: '2026',
         description: $localize`:@@certif_10_desc:Architecture Angular, cycle de vie et modes de rendu (SSR / SSG)
 Composants modulaires, liaisons de données, directives et pipes personnalisés
@@ -242,14 +242,14 @@ Formulaires réactifs (ReactiveFormsModule) et validation fine des données
 Tests automatisés, composants Angular Material et internationalisation (i18n)`,
         site: 'Dyma',
         link: 'https://dyma.fr/',
-        pdf: 'certification-angular-GARNIER-BOIDUN-Emmanuel.pdf',
+        pdf: 'certifications/certification-angular-GARNIER-BOIDUN-Emmanuel.pdf',
         status: 'obtained'
     },
     {
         id: '12',
         name: 'Spring Boot',
-        image: 'certif-spring-boot.png',
-        image_minimize: 'certif-spring-boot-640-452.png',
+        image: 'certifications/certif-spring-boot.png',
+        image_minimize: 'certifications/certif-spring-boot-640-452.png',
         obtained_date: '2026',
         description: $localize`:@@certif_11_desc:Architecture applicative en couches et structuration de projets Java modernes
 Développement d'APIs RESTful avec contrôleurs Spring MVC et routage
@@ -259,7 +259,7 @@ Validation des données, gestion centralisée des erreurs et tests unitaires / d
 Conteneurisation Docker, déploiement Cloud et principes Clean Code & SOLID`,
         site: 'Dyma',
         link: 'https://dyma.fr/',
-        pdf: 'certification-spring-boot-GARNIER-BOIDUN-Emmanuel.pdf',
+        pdf: 'certifications/certification-spring-boot-GARNIER-BOIDUN-Emmanuel.pdf',
         status: 'obtained'
     },
     {
