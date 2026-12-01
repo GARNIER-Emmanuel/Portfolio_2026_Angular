@@ -19,14 +19,17 @@ Structurer son travail et le contexte réutilisable avec les Projects, Skills et
     {
         id: '23',
         name: 'Claude Code 101',
-        image: '',
+        image: 'certifications/certif-claude-code-101.png',
+        image_minimize: 'certifications/certif-claude-code-101-640-452.png',
+        obtained_date: '2026',
         description: $localize`:@@certif_23_desc:Installer et configurer Claude Code dans le terminal, l'IDE (VS Code, JetBrains) et sur le web
 Maîtriser la boucle agentique, les modes d'exécution et la gestion du contexte (/compact, /clear, /context)
 Structurer la mémoire projet persistante avec CLAUDE.md et appliquer le workflow Explore → Plan → Code → Commit
 Étendre Claude Code avec des sous-agents personnalisés, des serveurs MCP et des hooks`,
         site: 'Claude Academy',
-        link: 'https://academy.claude.com/courses/claude-code-101',
-        status: 'in_progress'
+        link: 'https://academy.claude.com/verify/df1c5ed3d069fa07293579d192d1c520',
+        pdf: 'certifications/claude-academy-badge-claude-code-101.pdf',
+        status: 'obtained'
     },
     {
         id: '20',
