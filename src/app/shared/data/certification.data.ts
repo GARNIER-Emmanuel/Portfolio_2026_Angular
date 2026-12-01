@@ -74,6 +74,30 @@ Optimiser la gestion du contexte et l'orchestration de flux agentiques complexes
         status: 'in_progress'
     },
     {
+        id: '26',
+        name: 'Building effective human-agent teams',
+        image: '',
+        description: $localize`:@@certif_26_desc:Comprendre le passage d'une IA « solo » (chat isolé) à une IA collaborative (« multiplayer AI ») en équipe
+Concevoir des agents coéquipiers dotés de contexte partagé, de mémoire persistante et d'identifiants dédiés
+Appliquer les pratiques clés de délégation, d'alignement sur les objectifs et de passation humain-agent
+Évaluer la maturité organisationnelle grâce à une checklist de préparation avant déploiement`,
+        site: 'Claude Academy',
+        link: 'https://academy.claude.com/fr/courses/building-effective-human-agent-teams',
+        status: 'in_progress'
+    },
+    {
+        id: '27',
+        name: 'Deploying Claude Enterprise with confidence',
+        image: '',
+        description: $localize`:@@certif_27_desc:Maîtriser les cinq décisions structurantes d'un déploiement Claude Enterprise : structure, accès, gouvernance, budget et visibilité
+Configurer l'identité, les groupes, le provisioning utilisateurs et les permissions d'accès aux fonctionnalités
+Définir les règles de gouvernance des données, les connecteurs de connaissances et les plafonds de dépenses
+Piloter l'adoption à l'échelle de l'entreprise via les tableaux de bord analytiques et un plan de déploiement complet`,
+        site: 'Claude Academy',
+        link: 'https://academy.claude.com/fr/courses/deploying-claude-enterprise-with-confidence',
+        status: 'in_progress'
+    },
+    {
         id: '1',
         name: 'Google AI Professional Certificate',
         image: 'certifications/Certif-Google-AI-final.png',
