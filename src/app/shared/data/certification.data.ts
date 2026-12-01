@@ -74,30 +74,6 @@ Optimiser la gestion du contexte et l'orchestration de flux agentiques complexes
         status: 'in_progress'
     },
     {
-        id: '24',
-        name: 'Introduction to Agent Skills',
-        image: '',
-        description: $localize`:@@certif_24_desc:Comprendre l'architecture des Agent Skills et leur rôle face à CLAUDE.md, aux hooks et aux sous-agents
-Créer des skills réutilisables avec frontmatter SKILL.md et des descriptions fiables pour le déclenchement
-Configurer les accès outils (allowed-tools) et organiser des skills multi-fichiers à chargement progressif
-Partager, distribuer en équipe (dépôt Git, plugins) et diagnostiquer les problèmes de chargement ou conflits`,
-        site: 'Claude Academy',
-        link: 'https://academy.claude.com/courses/introduction-to-agent-skills',
-        status: 'in_progress'
-    },
-    {
-        id: '25',
-        name: 'Introduction to Subagents',
-        image: '',
-        description: $localize`:@@certif_25_desc:Comprendre le fonctionnement des sous-agents : fenêtre de contexte isolée, délégation et restitution de synthèse
-Créer des sous-agents personnalisés (/agents, Markdown + frontmatter YAML) au niveau projet ou utilisateur
-Concevoir des prompts système efficaces, des formats de sortie structurés et des restrictions d'outils
-Appliquer les bonnes pratiques et éviter les anti-patterns pour arbitrer quand déléguer à un sous-agent`,
-        site: 'Claude Academy',
-        link: 'https://academy.claude.com/courses/introduction-to-subagents',
-        status: 'in_progress'
-    },
-    {
         id: '1',
         name: 'Google AI Professional Certificate',
         image: 'certifications/Certif-Google-AI-final.png',
