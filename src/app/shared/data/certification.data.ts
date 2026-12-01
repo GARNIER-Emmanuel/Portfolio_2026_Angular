@@ -34,14 +34,17 @@ Structurer la mémoire projet persistante avec CLAUDE.md et appliquer le workflo
     {
         id: '20',
         name: 'Claude Code in action',
-        image: '',
+        image: 'certifications/certif-claude-code-in-action.png',
+        image_minimize: 'certifications/certif-claude-code-in-action-640-452.png',
+        obtained_date: '2026',
         description: $localize`:@@certif_20_desc:Maîtriser les workflows de développement quotidiens et le mode planification avant de coder
 Automatiser l'écriture et l'exécution des tests ainsi que les bonnes pratiques de revue de code
 Configurer les permissions, hooks, skills réutilisables et exécutions autonomes
 Intégrer Claude Code dans les pipelines CI/CD et workflows GitHub Actions`,
         site: 'Claude Academy',
-        link: 'https://academy.claude.com/courses/claude-code-in-action',
-        status: 'in_progress'
+        link: 'https://academy.claude.com/verify/3b1d1a368dd3906d61c6b6d5d9a5b9f2',
+        pdf: 'certifications/claude-academy-badge-claude-code-in-action.pdf',
+        status: 'obtained'
     },
     {
         id: '21',
