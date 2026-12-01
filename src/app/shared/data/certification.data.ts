@@ -49,14 +49,17 @@ Intégrer Claude Code dans les pipelines CI/CD et workflows GitHub Actions`,
     {
         id: '21',
         name: 'Introduction to Model Context Protocol (MCP)',
-        image: '',
+        image: 'certifications/certif-intro-mcp.png',
+        image_minimize: 'certifications/certif-intro-mcp-640-452.png',
+        obtained_date: '2026',
         description: $localize`:@@certif_21_desc:Comprendre l'architecture client-serveur et le standard ouvert Model Context Protocol (MCP)
 Maîtriser les trois primitives fondamentales : Tools, Resources et Prompts
 Connecter Claude Code aux outils externes (bases PostgreSQL/MySQL, GitHub, Jira et documentation)
 Développer, tester et déboguer des serveurs et clients MCP avec MCP Inspector`,
         site: 'Claude Academy',
-        link: 'https://academy.claude.com/courses/introduction-to-model-context-protocol',
-        status: 'in_progress'
+        link: 'https://academy.claude.com/verify/340264c4e09790596ab060e13d305e54',
+        pdf: 'certifications/claude-academy-badge-intro-mcp.pdf',
+        status: 'obtained'
     },
     {
         id: '22',
