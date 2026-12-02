@@ -14,6 +14,7 @@ Structurer son travail et le contexte réutilisable avec les Projects, Skills et
         site: 'Claude Academy',
         link: 'https://academy.claude.com/badges/fe81aeb1-6169-4080-8e5e-6f546c7f8604',
         pdf: 'certifications/claude-academy-badge-claude-101.pdf',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -29,6 +30,7 @@ Structurer la mémoire projet persistante avec CLAUDE.md et appliquer le workflo
         site: 'Claude Academy',
         link: 'https://academy.claude.com/verify/df1c5ed3d069fa07293579d192d1c520',
         pdf: 'certifications/claude-academy-badge-claude-code-101.pdf',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -44,6 +46,7 @@ Intégrer Claude Code dans les pipelines CI/CD et workflows GitHub Actions`,
         site: 'Claude Academy',
         link: 'https://academy.claude.com/verify/3b1d1a368dd3906d61c6b6d5d9a5b9f2',
         pdf: 'certifications/claude-academy-badge-claude-code-in-action.pdf',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -59,6 +62,7 @@ Développer, tester et déboguer des serveurs et clients MCP avec MCP Inspector`
         site: 'Claude Academy',
         link: 'https://academy.claude.com/verify/340264c4e09790596ab060e13d305e54',
         pdf: 'certifications/claude-academy-badge-intro-mcp.pdf',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -71,6 +75,7 @@ Concevoir et sécuriser des serveurs MCP personnalisés adaptés aux workflows m
 Optimiser la gestion du contexte et l'orchestration de flux agentiques complexes`,
         site: 'Claude Academy',
         link: 'https://academy.claude.com/courses/model-context-protocol-advanced-topics',
+        kind: 'formation',
         status: 'in_progress'
     },
     {
@@ -86,6 +91,7 @@ Appliquer les pratiques clés de délégation, d'alignement sur les objectifs et
         site: 'Claude Academy',
         link: 'https://academy.claude.com/verify/f93f765e4a91377f9f2b06a0de63495d',
         pdf: 'certifications/claude-academy-badge-building-effective-human-agent-teams.pdf',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -98,6 +104,7 @@ Définir les règles de gouvernance des données, les connecteurs de connaissanc
 Piloter l'adoption à l'échelle de l'entreprise via les tableaux de bord analytiques et un plan de déploiement complet`,
         site: 'Claude Academy',
         link: 'https://academy.claude.com/fr/courses/deploying-claude-enterprise-with-confidence',
+        kind: 'formation',
         status: 'in_progress'
     },
     {
@@ -112,6 +119,7 @@ Maîtriser les cas d'usage clés : analyse de données, recherche documentaire, 
 Concevoir des applications personnalisées adaptées aux besoins métiers via le vibe coding`,
         site: 'Google',
         link: 'https://www.coursera.org/professional-certificates/google-ai',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -126,6 +134,7 @@ Préparer le déploiement applicatif : ancrage sur documents réels, gestion des
 Utiliser Google AI Studio pour orchestrer l'ensemble du cycle de vie de l'application`,
         site: 'Google',
         link: 'https://www.coursera.org/professional-certificates/google-ai',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -140,6 +149,7 @@ Traduire les besoins métiers exprimés en langage naturel en code opérationnel
 Concevoir des solutions sur mesure avec des outils avancés comme Google AI Studio`,
         site: 'Google',
         link: 'https://www.coursera.org/professional-certificates/google-ai',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -154,6 +164,7 @@ Générer et optimiser des formules complexes dans Google Sheets avec Gemini
 Créer des visualisations de données percutantes pour communiquer efficacement les insights`,
         site: 'Google',
         link: 'https://www.coursera.org/professional-certificates/google-ai',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -168,6 +179,7 @@ Définir des chartes et directives graphiques pour garantir la cohérence de mar
 Évaluer et affiner les livrables créatifs grâce à des revues guidées par critères de design`,
         site: 'Google',
         link: 'https://www.coursera.org/professional-certificates/google-ai',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -182,6 +194,7 @@ Adapter le ton, le style et le persona selon les audiences cibles avec Gemini Ca
 Simuler des scénarios professionnels et jeux de rôles en temps réel avec Gemini Live`,
         site: 'Google',
         link: 'https://www.coursera.org/professional-certificates/google-ai',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -196,6 +209,7 @@ Configurer des assistants experts sur mesure avec Gemini pour challenger les ré
 Vérifier l'exactitude des sources et ancrer les synthèses sur des données fiables et vérifiées`,
         site: 'Google',
         link: 'https://www.coursera.org/professional-certificates/google-ai',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -210,6 +224,7 @@ Consolider les plans de projet en anticipant les risques, dépendances et points
 Centraliser et structurer la documentation projet au sein d'une base de connaissances unifiée`,
         site: 'Google',
         link: 'https://www.coursera.org/professional-certificates/google-ai',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -224,6 +239,7 @@ Structurer des prompts efficaces et contextualisés pour obtenir des résultats 
 Identifier les opportunités clés d'intégration de l'IA dans son flux de travail quotidien`,
         site: 'Google',
         link: 'https://www.coursera.org/professional-certificates/google-ai',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -239,6 +255,7 @@ Développer et valider un projet complet avec Git, tests, revues de code et CI/C
         site: 'Dyma',
         link: 'https://dyma.fr/',
         pdf: 'certifications/certification-claude-code.pdf',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -255,6 +272,7 @@ Tests automatisés, composants Angular Material et internationalisation (i18n)`,
         site: 'Dyma',
         link: 'https://dyma.fr/',
         pdf: 'certifications/certification-angular-GARNIER-BOIDUN-Emmanuel.pdf',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -272,6 +290,7 @@ Conteneurisation Docker, déploiement Cloud et principes Clean Code & SOLID`,
         site: 'Dyma',
         link: 'https://dyma.fr/',
         pdf: 'certifications/certification-spring-boot-GARNIER-BOIDUN-Emmanuel.pdf',
+        kind: 'formation',
         status: 'obtained'
     },
     {
@@ -285,6 +304,7 @@ Maîtrise de l'écosystème de développement Anthropic, incluant l'outil CLI Cl
 Sécurité, conformité et déploiement de solutions d'IA générative en environnement de production`,
         site: 'Anthropic / Pearson VUE',
         link: 'https://www.pearsonvue.com/us/en/anthropic.html',
+        kind: 'certification',
         status: 'wish'
     },
     {
@@ -297,6 +317,7 @@ Microservices avec Spring Cloud : découverte de services, communication inter-s
 Stratégies de tests (unitaires, intégration, E2E), automatisation CI et observabilité`,
         site: 'Board Infinity',
         link: 'https://www.coursera.org/learn/advanced-spring-boot-development',
+        kind: 'formation',
         status: 'wish'
     },
     {
@@ -310,6 +331,7 @@ Revue de code automatisée, débogage et détection de failles de sécurité
 Intégration d'assistants IA dans l'IDE et automatisation du workflow de dev`,
         site: 'DeepLearning.AI',
         link: 'https://www.coursera.org/professional-certificates/generative-ai-for-software-development',
+        kind: 'formation',
         status: 'wish'
     },
     {
@@ -321,6 +343,7 @@ Gestion des services serverless (Lambda, API Gateway), bases de données (Dynamo
 Mise en place de pipelines CI/CD et surveillance applicative via CloudWatch et X-Ray`,
         site: 'AWS',
         link: 'https://aws.amazon.com/certification/certified-developer-associate/',
+        kind: 'certification',
         status: 'wish'
     },
     {
@@ -332,6 +355,7 @@ Orchestration multi-conteneurs avec Docker Compose et gestion des réseaux et vo
 Déploiement, monitoring et maintenance d'infrastructures conteneurisées`,
         site: 'Mirantis',
         link: 'https://training.mirantis.com/certification/dca-certification-exam/',
+        kind: 'certification',
         status: 'wish'
     },
     {
@@ -344,6 +368,7 @@ Architectures logicielles modernes : microservices, SOA, événementielle et mod
 Gestion de la dette technique, découplage et maintenabilité des systèmes distribués`,
         site: 'University of Alberta',
         link: 'https://www.coursera.org/specializations/software-design-architecture',
+        kind: 'formation',
         status: 'wish'
     },
 

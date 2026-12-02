@@ -1,30 +1,60 @@
 <div class="flex flex-col gap-12 w-full min-w-0">
-    @for (group of obtainedBySite(); track group.site) {
-    <div class="flex flex-col gap-4 w-full min-w-0">
-        <h3 class="text-primary-90 text-2xl font-bold">Certifications {{ group.site }}</h3>
+    @if (obtainedCertifications().length > 0) {
+    <div class="flex flex-col gap-4 w-full min-w-0" data-testid="obtained-certifications-section">
+        <h3 class="text-primary-90 text-2xl sm:text-3xl font-bold" i18n="@@certif_section_certifications">
+            Certifications
+        </h3>
 
         <div
             class="flex overflow-x-auto w-full min-w-0 overscroll-x-contain touch-pan-x snap-x snap-mandatory gap-4 pb-4 sm:grid sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-6 sm:overflow-visible">
-            @for (certification of group.items; track certification.id) {
+            @for (certification of obtainedCertifications(); track certification.id) {
             <a (click)="openDialogCertif(certification)" role="button" tabindex="0"
                 [matTooltip]="certification.name" [attr.aria-label]="certification.name"
                 matTooltipTouchGestures="off"
                 (keydown.enter)="openDialogCertif(certification)"
                 class="w-[44vw] max-w-[150px] snap-start shrink-0 select-none sm:w-full sm:max-w-none block group transition-all duration-200 hover:-translate-y-1 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500 rounded-se-3xl rounded-es-3xl">
 
-                <img alt="image certification" [ngSrc]="certification.image_minimize!" width="650" height="452"
-                    draggable="false"
+                <img alt="image certification" [ngSrc]="certification.image_minimize || certification.image" width="650"
+                    height="452" draggable="false"
                     class="w-full pointer-events-none rounded-se-3xl rounded-es-3xl object-cover bg-white shadow-xs select-none" />
             </a>
             }
         </div>
     </div>
     }
+
+    @if (obtainedFormationsBySite().length > 0) {
+    <div class="flex flex-col gap-8 w-full min-w-0" data-testid="obtained-formations-section">
+        <h3 class="text-primary-90 text-2xl sm:text-3xl font-bold" i18n="@@certif_section_formations">
+            Formations
+        </h3>
+
+        @for (group of obtainedFormationsBySite(); track group.site) {
+        <div class="flex flex-col gap-4 w-full min-w-0">
+            <h4 class="text-primary-90/90 text-xl font-semibold">{{ group.site }}</h4>
+
+            <div
+                class="flex overflow-x-auto w-full min-w-0 overscroll-x-contain touch-pan-x snap-x snap-mandatory gap-4 pb-4 sm:grid sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-6 sm:overflow-visible">
+                @for (certification of group.items; track certification.id) {
+                <a (click)="openDialogCertif(certification)" role="button" tabindex="0"
+                    [matTooltip]="certification.name" [attr.aria-label]="certification.name"
+                    matTooltipTouchGestures="off"
+                    (keydown.enter)="openDialogCertif(certification)"
+                    class="w-[44vw] max-w-[150px] snap-start shrink-0 select-none sm:w-full sm:max-w-none block group transition-all duration-200 hover:-translate-y-1 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500 rounded-se-3xl rounded-es-3xl">
+
+                    <img alt="image certification" [ngSrc]="certification.image_minimize || certification.image"
+                        width="650" height="452" draggable="false"
+                        class="w-full pointer-events-none rounded-se-3xl rounded-es-3xl object-cover bg-white shadow-xs select-none" />
+                </a>
+                }
+            </div>
+        </div>
+        }
+    </div>
+    }
 </div>
 
-
-
-<div class=" grid grid-cols-1 lg:grid-cols-2 gap-6">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
     <div>
         <h3 class="text-xl text-primary-90 sm:text-2xl md:text-3xl font-bold mb-4 text-center mt-10"
             i18n="@@certif_status_inprogress">En cours</h3>

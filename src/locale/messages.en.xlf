@@ -1351,11 +1351,25 @@ Built with Symfony 6.2, Doctrine ORM, Twig, Bootstrap, and MySQL</target>
         </context-group>
       </trans-unit>
       <trans-unit id="section_certifications" datatype="html">
-        <source> Mes Certifications </source>
-        <target> My Certifications </target>
+        <source> Certifications &amp; Formations </source>
+        <target> Certifications &amp; Courses </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/views/homepage/homepage.html</context>
           <context context-type="linenumber">110,113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="certif_section_certifications" datatype="html">
+        <source> Certifications </source>
+        <target> Certifications </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/views/homepage/certifications/certifications.html</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="certif_section_formations" datatype="html">
+        <source> Formations </source>
+        <target> Courses </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/views/homepage/certifications/certifications.html</context>
         </context-group>
       </trans-unit>
       <trans-unit id="interests_title" datatype="html">

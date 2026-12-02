@@ -52,6 +52,7 @@ obtained_date: '2026', // année de délivrance lue sur le PDF
 site: 'Claude Academy',
 link: '<verify_url_ou_lien_badge>',
 pdf: 'certifications/<nom_pdf>',
+kind: 'formation', // 'certification' | 'formation' (lors de la création d'une nouvelle entrée)
 status: 'obtained'
 ```
 

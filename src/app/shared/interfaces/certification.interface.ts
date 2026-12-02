@@ -1,3 +1,5 @@
+export type CertificationKind = 'certification' | 'formation';
+
 export interface Certification {
     id: string;
     name: string;
@@ -8,5 +10,6 @@ export interface Certification {
     site: string;
     link: string;
     pdf?: string;
+    kind: CertificationKind;
     status: 'obtained' | 'in_progress' | 'wish';
 }

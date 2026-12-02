@@ -18,10 +18,16 @@ export class Certifications {
   protected readonly certifications = signal<Certification[]>(CERTIFICATIONS_DATA);
   readonly dialogCertif = inject(MatDialog);
 
-  protected readonly obtainedBySite = computed(() => {
+  protected readonly obtainedCertifications = computed(() =>
+    this.certifications().filter(
+      (cert) => cert.status === 'obtained' && cert.kind === 'certification',
+    ),
+  );
+
+  protected readonly obtainedFormationsBySite = computed(() => {
     const map = new Map<string, Certification[]>();
     for (const cert of this.certifications()) {
-      if (cert.status === 'obtained') {
+      if (cert.status === 'obtained' && cert.kind === 'formation') {
         const list = map.get(cert.site) ?? [];
         list.push(cert);
         map.set(cert.site, list);
@@ -39,5 +45,4 @@ export class Certifications {
       autoFocus: false,
     });
   }
-
 }
