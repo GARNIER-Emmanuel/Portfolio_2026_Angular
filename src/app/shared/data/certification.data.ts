@@ -76,14 +76,17 @@ Optimiser la gestion du contexte et l'orchestration de flux agentiques complexes
     {
         id: '26',
         name: 'Building effective human-agent teams',
-        image: '',
+        image: 'certifications/certif-building-effective-human-agent-teams.png',
+        image_minimize: 'certifications/certif-building-effective-human-agent-teams-640-452.png',
+        obtained_date: '2026',
         description: $localize`:@@certif_26_desc:Comprendre le passage d'une IA « solo » (chat isolé) à une IA collaborative (« multiplayer AI ») en équipe
 Concevoir des agents coéquipiers dotés de contexte partagé, de mémoire persistante et d'identifiants dédiés
 Appliquer les pratiques clés de délégation, d'alignement sur les objectifs et de passation humain-agent
 Évaluer la maturité organisationnelle grâce à une checklist de préparation avant déploiement`,
         site: 'Claude Academy',
-        link: 'https://academy.claude.com/fr/courses/building-effective-human-agent-teams',
-        status: 'in_progress'
+        link: 'https://academy.claude.com/verify/f93f765e4a91377f9f2b06a0de63495d',
+        pdf: 'certifications/claude-academy-badge-building-effective-human-agent-teams.pdf',
+        status: 'obtained'
     },
     {
         id: '27',
